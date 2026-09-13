@@ -1,2 +1,1 @@
-# AfriGenAI
-My Tech Portfolio 
+
